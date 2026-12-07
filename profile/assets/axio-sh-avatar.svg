@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141925"/><stop offset="1" stop-color="#0a0d13"/></linearGradient><radialGradient id="w" cx="0.32" cy="0.22" r="0.75"><stop offset="0" stop-color="#7ba0ff" stop-opacity="0.26"/><stop offset="1" stop-color="#7ba0ff" stop-opacity="0"/></radialGradient></defs><rect width="1024" height="1024" fill="url(#g)"/><rect width="1024" height="1024" fill="url(#w)"/><svg x="210.28571428571428" y="210.28571428571428" width="603.4285714285714" height="603.4285714285714" viewBox="0 0 24 24" preserveAspectRatio="xMidYMid meet" overflow="visible" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Peak, the Axio logo without its tile: for the site's header, footer, tab icon and social card. -->
+  <path d="M4 20 12 4l8 16" stroke="#7ba0ff" stroke-width="2.6"/>
+  <circle cx="12" cy="14.5" r="2" fill="#7ba0ff"/>
+</svg>
+</svg>
